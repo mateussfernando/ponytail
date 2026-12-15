@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "band": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/antigravity-band/dist/server.mjs"]
+    }
+  }
+}
